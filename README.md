@@ -5,7 +5,7 @@ A patient-level analytics project. It explores how smoking status, age, choleste
 1. **Power BI report** (built by following the steps below) for interactive analysis.
 2. **Web dashboard** (`index.html`) that shows the same analysis in any browser.
 
-**Live demo:** https://roshnimulkewar22-arch.github.io/smoking-health-analysis/
+**Live demo:** https://roshnimulkewar22-arch.github.io/smoking-and-health-analysis/
 
 **All patient data is synthetic and for learning only. It is not real patient data, and nothing here is medical advice.**
 
